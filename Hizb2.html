@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>مسابقة سورة البقرة – الحزب الأول</title>
+<style>
+body { font-family: Arial, sans-serif; direction: rtl; padding: 20px; background-color: #fff8e7; overflow-x: hidden; }
+h1 { text-align: center; color: #d35400; text-shadow: 1px 1px #f39c12; }
+.question { margin-bottom: 20px; padding: 15px; background-color: #fef3cd; border-radius: 8px; border: 1px solid #ffeeba; position: relative; }
+.options label { display: block; margin: 5px 0; cursor: pointer; }
+button { background-color: #27ae60; color: white; padding: 10px 15px; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+button:hover { background-color: #2ecc71; }
+#result { margin-top: 20px; font-size: 20px; font-weight: bold; text-align: center; }
+#encouragement { margin-top: 15px; font-size: 18px; color: #2980b9; text-align: center; font-weight: bold; white-space: pre-line; }
+#anticheat { margin-top: 10px; font-size: 16px; color: #e74c3c; text-align: center; font-weight: bold; }
+.confetti, .name { position: absolute; animation: fall 3s linear forwards; z-index: 10; font-weight: bold; }
+@keyframes fall { 0% {transform: translateY(0) rotate(0deg);} 100% {transform: translateY(400px) rotate(360deg); opacity: 0;} }
+.icon { margin-left: 10px; }
+</style>
+</head>
+<body>
+
+<h1>🎉 مسابقة سورة البقرة – الحزب الأول 🎉</h1>
+
+<form id="quizForm">
+
+<!-- 1 -->
+<div class="question">
+<p>1. رقم آية أول نداء لبني إسرائيل <span class="icon">📜</span></p>
+<div class="options">
+<label><input type="radio" name="q1" value="false"> 21</label>
+<label><input type="radio" name="q1" value="true"> 40</label>
+<label><input type="radio" name="q1" value="false"> 47</label>
+<label><input type="radio" name="q1" value="false"> 60</label>
+</div>
+</div>
+
+<!-- 2 -->
+<div class="question">
+<p>2. رقم آية أول نداء للناس <span class="icon">🌍</span></p>
+<div class="options">
+<label><input type="radio" name="q2" value="true"> 21</label>
+<label><input type="radio" name="q2" value="false"> 40</label>
+<label><input type="radio" name="q2" value="false"> 168</label>
+<label><input type="radio" name="q2" value="false"> 255</label>
+</div>
+</div>
+
+<!-- 3 -->
+<div class="question">
+<p>3. رقم أول ميثاق صريح <span class="icon">✍️</span></p>
+<div class="options">
+<label><input type="radio" name="q3" value="false"> 40</label>
+<label><input type="radio" name="q3" value="true"> 63</label>
+<label><input type="radio" name="q3" value="false"> 83</label>
+<label><input type="radio" name="q3" value="false"> 93</label>
+</div>
+</div>
+
+<!-- 4 -->
+<div class="question">
+<p>4. ثاني نداء لبني إسرائيل <span class="icon">🕋</span></p>
+<div class="options">
+<label><input type="radio" name="q4" value="true"> 47</label>
+<label><input type="radio" name="q4" value="false"> 122</label>
+<label><input type="radio" name="q4" value="false"> 63</label>
+<label><input type="radio" name="q4" value="false"> 83</label>
+</div>
+</div>
+
+<!-- 5 -->
+<div class="question">
+<p>5. رقم آية الدين <span class="icon">📖</span></p>
+<div class="options">
+<label><input type="radio" name="q5" value="false"> 255</label>
+<label><input type="radio" name="q5" value="true"> 282</label>
+<label><input type="radio" name="q5" value="false"> 60</label>
+<label><input type="radio" name="q5" value="false"> 21</label>
+</div>
+</div>
+
+<!-- 6 -->
+<div class="question">
+<p>6. رقم آية الكرسي <span class="icon">🛐</span></p>
+<div class="options">
+<label><input type="radio" name="q6" value="true"> 255</label>
+<label><input type="radio" name="q6" value="false"> 282</label>
+<label><input type="radio" name="q6" value="false"> 40</label>
+<label><input type="radio" name="q6" value="false"> 21</label>
+</div>
+</div>
+
+<!-- 7 -->
+<div class="question">
+<p>7. عدد الأرباع <span class="icon">🗂️</span></p>
+<div class="options">
+<label><input type="radio" name="q7" value="false"> 16</label>
+<label><input type="radio" name="q7" value="true"> 20</label>
+<label><input type="radio" name="q7" value="false"> 25</label>
+<label><input type="radio" name="q7" value="false"> 40</label>
+</div>
+</div>
+
+<!-- 8 -->
+<div class="question">
+<p>8. عدد نداءات الناس <span class="icon">📣</span></p>
+<div class="options">
+<label><input type="radio" name="q8" value="false"> 1</label>
+<label><input type="radio" name="q8" value="true"> 2</label>
+<label><input type="radio" name="q8" value="false"> 3</label>
+<label><input type="radio" name="q8" value="false"> 4</label>
+</div>
+</div>
+
+<!-- 9 -->
+<div class="question">
+<p>9. عدد المواثيق <span class="icon">📜</span></p>
+<div class="options">
+<label><input type="radio" name="q9" value="false"> 3</label>
+<label><input type="radio" name="q9" value="true"> 4</label>
+<label><input type="radio" name="q9" value="false"> 5</label>
+<label><input type="radio" name="q9" value="false"> 6</label>
+</div>
+</div>
+
+<!-- 10 -->
+<div class="question">
+<p>10. عدد النداءات لبني إسرائيل <span class="icon">🕋</span></p>
+<div class="options">
+<label><input type="radio" name="q10" value="false"> 2</label>
+<label><input type="radio" name="q10" value="true"> 3</label>
+<label><input type="radio" name="q10" value="false"> 4</label>
+<label><input type="radio" name="q10" value="false"> 5</label>
+</div>
+</div>
+
+<!-- 11 -->
+<div class="question">
+<p>11. الآية التي يبدأ بها الربع الرابع <span class="icon">🔢</span></p>
+<div class="options">
+<label><input type="radio" name="q11" value="false"> 24</label>
+<label><input type="radio" name="q11" value="false"> 43</label>
+<label><input type="radio" name="q11" value="true"> 60</label>
+<label><input type="radio" name="q11" value="false"> 74</label>
+</div>
+</div>
+
+<!-- 12 -->
+<div class="question">
+<p>12. بماذا ينتهي الربع الثاني؟ <span class="icon">🕌</span></p>
+<div class="options">
+<label><input type="radio" name="q12" value="true"> "وأقيموا الصلاة وآتوا الزكاة واركعوا مع الراكعين"</label>
+<label><input type="radio" name="q12" value="false"> "أفلا يتدبرون القرآن"</label>
+<label><input type="radio" name="q12" value="false"> "يا بني إسرائيل اذكروا نعمتي"</label>
+<label><input type="radio" name="q12" value="false"> "إن الذين كفروا سواء عليهم"</label>
+</div>
+</div>
+
+<button type="button" onclick="checkAnswers()">🎊 عرض النتيجة 🎊</button>
+</form>
+
+<div id="anticheat"></div>
+<div id="result"></div>
+<div id="encouragement"></div>
+
+<script>
+const girlsNames = ["وسيلة","لكبيرة","حياة","مريم","أم طه","وئام","إيمان"];
+
+document.querySelectorAll('input[type="radio"]').forEach(opt => {
+opt.addEventListener('click', () => {
+const anticheat = document.getElementById('anticheat');
+anticheat.innerText = "❌ لا للغش، أنا أراك 👀";
+setTimeout(() => anticheat.innerText = "", 2000);
+});
+});
+
+function checkAnswers() {
+const form = document.getElementById('quizForm');
+let score = 0;
+for(let i=1; i<=12; i++){
+const q = form['q'+i];
+if(!q) continue;
+for(let option of q){
+if(option.checked && option.value === "true"){
+score++;
+showConfetti(q[0].closest('.question'));
+dropGirlsNames();
+}
+}
+}
+
+document.getElementById('result').innerHTML = "🎉 نتيجتك: " + score + " / 12 🎉";
+
+let message = "";
+if(score === 12){
+message = "واو! ممتازة 😍👏، إنتوما بصراحة مجتهدين ومتميزين ومليحين! 🕌 مسجد السلام يبارك فيكم! 🎉";
+} else if(score >= 8){
+message = "برّاڨو! 😎 واصلوا الخدمة هكة، قريب تولّيوا من المتميزين والمحسنين 🌸✨";
+} else if(score >= 4){
+message = "ماشي الحال 😅، حاولوا مرة أخرى وخليوا الطاقة الإيجابية معاكم 🌟💪";
+} else {
+message = "أووووه 😅، ما تتقلقوش! كل مرة نتعلمو أكثر، والمرة الجاية تولّيوا أبطال 💖🎈";
+}
+message += "\n🎁 ديديكاس لطيف لـ Lil Mohssinin! 😎💫";
+document.getElementById('encouragement').innerText = message;
+}
+
+function showConfetti(element) {
+for(let i=0; i<15; i++){
+const conf = document.createElement('div');
+conf.className = 'confetti';
+conf.style.left = Math.random()*element.offsetWidth + 'px';
+conf.style.width = conf.style.height = `${5 + Math.random()*10}px`;
+conf.style.backgroundColor = `hsl(${Math.random()*360}, 70%, 60%)`;
+element.appendChild(conf);
+setTimeout(() => conf.remove(), 3000);
+}
+}
+
+function dropGirlsNames(){
+for(let i=0;i<5;i++){
+const nameDiv = document.createElement('div');
+nameDiv.className = 'name';
+nameDiv.style.left = Math.random()*window.innerWidth + 'px';
+nameDiv.style.top = '0px';
+nameDiv.style.fontSize = `${12 + Math.random()*10}px`;
+nameDiv.style.color = `hsl(${Math.random()*360}, 70%, 50%)`;
+nameDiv.innerText = girlsNames[Math.floor(Math.random()*girlsNames.length)];
+document.body.appendChild(nameDiv);
+nameDiv.style.animation = `fall ${2 + Math.random()*2}s linear forwards`;
+setTimeout(()=>nameDiv.remove(), 4000);
+}
+}
+</script>
+
+</body>
+</html>
